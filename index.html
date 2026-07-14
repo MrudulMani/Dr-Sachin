@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dr. Sachin's Dental Clinic & Root Canal Specialty Centre in AECS Layout, Marathahalli, Bengaluru. Experience world-class, painless dental treatments, implants, and cosmetic care. Book an appointment today!">
+  <title>Dr. Sachin's Dental Clinic & Root Canal Specialty Centre</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css?v=1.9">
+</head>
+<body>
+
+  <!-- Custom Cursor Elements -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="header-container">
+      <a href="#hero" class="logo-link">
+        <div class="logo-wrapper">
+          <img src="images/logo.png" alt="Dr. Sachin's Dental Clinic Logo" class="logo-img">
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">DR. SACHIN'S</span>
+          <span class="logo-subtitle">Dental clinic & "Root Canal" Specialty Centre</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu">
+        <a href="#hero" class="nav-item">Home</a>
+        <a href="#about" class="nav-item">About Dr. Sachin</a>
+        <a href="#services" class="nav-item">Services</a>
+        <a href="#reviews" class="nav-item">Reviews</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <!-- Booking Button & Theme Toggle -->
+      <div class="nav-cta">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <svg class="theme-icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="theme-icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+        <a href="#booking" class="btn btn-nav">Book Appointment</a>
+      </div>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-toggle" aria-label="Toggle Navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Dropdown Nav -->
+  <div class="mobile-nav">
+    <a href="#hero" class="mobile-nav-item">Home</a>
+    <a href="#about" class="mobile-nav-item">About Dr. Sachin</a>
+    <a href="#services" class="mobile-nav-item">Services</a>
+    <a href="#reviews" class="mobile-nav-item">Reviews</a>
+    <a href="#contact" class="mobile-nav-item">Contact</a>
+    <div class="mobile-nav-theme-row">
+      <span class="mobile-theme-label">Switch Theme</span>
+      <button id="mobile-theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+        <svg class="theme-icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <svg class="theme-icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+      </button>
+    </div>
+    <a href="#booking" class="btn btn-booking-mobile">Book Appointment</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="background-grid"></div>
+      <div class="glow-orb orb-1"></div>
+      <div class="glow-orb orb-2"></div>
+      
+      <div class="container hero-container">
+        <!-- Hero Text -->
+        <div class="hero-content">
+          <div class="rating-badge reveal-item">
+            <span class="star-icon">★</span>
+            <span class="rating-text">4.9/5 Rating (338 Google Reviews)</span>
+          </div>
+          
+          <h1 class="hero-heading reveal-text">
+            <span>Precision</span> Care.<br>
+            <span>Radiant</span> Smiles.
+          </h1>
+          
+          <p class="hero-description reveal-item">
+            Welcome to Dr. Sachin's Dental Clinic & "Root Canal" Specialty Centre. We blend advanced diagnostics, painless microscopic endodontics, and premium cosmetic dentistry to elevate your oral health.
+          </p>
+          
+          <div class="hero-ctas reveal-item">
+            <a href="#booking" class="btn btn-primary">Schedule Consultation</a>
+            <a href="#services" class="btn btn-secondary">Explore Services</a>
+          </div>
+        </div>
+
+        <!-- Hero Graphic Visual display -->
+        <div class="hero-visual reveal-item">
+          <div class="hero-visual-card">
+            <!-- Background Image -->
+            <div class="hero-visual-bg" style="background-image: url('images/clinic_interior.jpg');"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="scroll-down-indicator">
+        <span class="mouse-icon"><span class="wheel"></span></span>
+        <span class="arrow-down"></span>
+      </div>
+    </section>
+
+    <!-- Metrics Bar -->
+    <section class="metrics-section">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <h3 class="metric-number">338+</h3>
+            <p class="metric-label">Patient Reviews</p>
+          </div>
+          <div class="metric-card">
+            <h3 class="metric-number">4.9★</h3>
+            <p class="metric-label">Google Rating</p>
+          </div>
+          <div class="metric-card">
+            <h3 class="metric-number">100%</h3>
+            <p class="metric-label">Painless Focus</p>
+          </div>
+          <div class="metric-card">
+            <h3 class="metric-number">AECS</h3>
+            <p class="metric-label">Layout, Bengaluru</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (Dr. Sachin BDS, MDS) -->
+    <section class="about-section" id="about">
+      <div class="glow-orb orb-4"></div>
+      <div class="container">
+        <div class="about-grid">
+          <!-- Portrait Visual Frame -->
+          <div class="about-visual">
+            <div class="about-image-wrapper">
+              <div class="about-image-bg"></div>
+              <!-- Standard profile frame holding custom high-end vector art or loaded profile photo -->
+              <div class="about-image-placeholder">
+                <img src="images/dr_sachin.png" alt="Dr. Sachin BDS, MDS" class="about-portrait-img">
+                <div class="badge-text-3d">Brilliant Skills</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Description Text -->
+          <div class="about-content">
+            <span class="sub-heading reveal-item">Clinical Leader</span>
+            <h2 class="section-title reveal-text">Dr. Sachin, Endodontist Specialist</h2>
+            <p class="about-lead reveal-item">"Quality dental care focused on patient comfort, state-of-the-art precision, and lifetime structural durability."</p>
+            
+            <div class="about-text-details reveal-item">
+              <p>Dr. Sachin is an accomplished dental surgeon and specialist in Root Canal treatments and Restorative therapies. Backed by brilliant skills, extensive clinical experience, and an empathetic, patient-focused approach, Dr. Sachin runs a leading practice in AECS Layout, Marathahalli, Bengaluru.</p>
+              <p>Known for his mastery of microscopic root canal therapies, complex extractions, and smile design, Dr. Sachin ensures that every treatment is minimally invasive, virtually painless, and executed with maximum clinical hygiene and safety protocols.</p>
+            </div>
+            
+            <div class="signature-box reveal-item">
+              <div class="signature-details">
+                <h4 class="sig-name">Dr. Sachin</h4>
+                <p class="sig-title">B.D.S, M.D.S (Endodontics & Conservative Dentistry)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-heading reveal-item">Our Care Spectrum</span>
+          <h2 class="section-title reveal-text">Comprehensive Dental Services</h2>
+          <p class="section-desc reveal-item">From painless specialty root canal therapy to complete cosmetic smile designs, we deliver world-class clinical solutions. Click a card to read full treatment specifications.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Root Canal Card (Specialty) -->
+          <div class="service-card specialty-card">
+            <div class="service-icon-box">
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C8 2 6 5 6 9C6 13.5 10 18.5 11.5 21C11.8 21.5 12.2 21.5 12.5 21C14 18.5 18 13.5 18 9C18 5 16 2 12 2Z" stroke="#82E600" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 6V14" stroke="#82E600" stroke-width="2" stroke-linecap="round"/>
+                <path d="M10 12L12 14L14 12" stroke="#82E600" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="specialty-tag">Clinic Specialty</span>
+            </div>
+            <h3 class="service-title">Microscopic Root Canals</h3>
+            <p class="service-text">Dr. Sachin's core specialty. Precise, painless disinfection and cleaning of complex canal networks under high-precision magnification to preserve natural teeth.</p>
+            
+            <!-- Collapsible Drawer -->
+            <div class="service-details-drawer">
+              <div class="drawer-content">
+                <p class="drawer-desc">Under the high magnification of endodontic microscopes, we identify and treat complex, hidden root canal anatomy (like extra C-shaped canals or calcified passages) that traditional methods miss. This extreme visual control leads to higher success rates, zero infection relapse, and a completely painless process.</p>
+                <div class="drawer-spec-grid">
+                  <div><strong>Ideal For:</strong> Severe pulpitis, painful dental abscesses, deep decay, traumatic tooth crack pain.</div>
+                  <div><strong>Recovery:</strong> Immediate relief, mild tenderness resolves within 24 to 48 hours.</div>
+                </div>
+                <ul class="drawer-bullets">
+                  <li>Painless laser-assisted canal disinfection</li>
+                  <li>Single-visit therapy options available for busy schedules</li>
+                  <li>98% clinical success rate in saving natural teeth</li>
+                </ul>
+              </div>
+            </div>
+            <button class="btn-drawer-toggle">Learn More <span>▼</span></button>
+          </div>
+
+          <!-- Dental Implants -->
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3V9M12 9L9 6M12 9L15 6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M7 13H17M8 17H16M10 21H14" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+                <path d="M5 9C5 9 7 9 9 11C10 12 10 13 12 13C14 13 14 12 15 11C17 9 19 9 19 9" stroke="#82E600" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Dental Implants</h3>
+            <p class="service-text">Permanent, structurally secure restorations that replace missing teeth. Regain full chewing capability and natural smile aesthetics with advanced materials.</p>
+            
+            <!-- Collapsible Drawer -->
+            <div class="service-details-drawer">
+              <div class="drawer-content">
+                <p class="drawer-desc">We replace missing teeth from the roots up. A medical-grade, highly biocompatible titanium post is gently placed into the jawbone, where it fuses naturally (osseointegration). Once healed, it is topped with a custom zirconia crown that mimics the light-reflection and strength of real teeth.</p>
+                <div class="drawer-spec-grid">
+                  <div><strong>Ideal For:</strong> Single or multiple missing teeth, loose dentures, restoring chewing strength.</div>
+                  <div><strong>Recovery:</strong> Primary healing in 3-5 days; complete integration in 3-6 months.</div>
+                </div>
+                <ul class="drawer-bullets">
+                  <li>Prevents surrounding bone deterioration</li>
+                  <li>Surgically guided, high-precision placement</li>
+                  <li>Custom-shaded crowns for a seamless smile fit</li>
+                </ul>
+              </div>
+            </div>
+            <button class="btn-drawer-toggle">Learn More <span>▼</span></button>
+          </div>
+
+          <!-- Cosmetic Procedures -->
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3V21M3 12H21" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.3"/>
+                <path d="M5 12C5 8.13401 8.13401 5 12 5C15.866 5 19 8.13401 19 12C19 15.866 15.866 19 12 19C8.13401 19 5 15.866 5 12Z" stroke="#82E600" stroke-width="2"/>
+                <path d="M8 9.5C9.5 9 10 7.5 10 7.5M16 14.5C14.5 15 14 16.5 14 16.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Cosmetic Smile Designing</h3>
+            <p class="service-text">Custom veneers, structural composite bonding, and alignment corrections designed to harmonize perfectly with your unique facial features.</p>
+            
+            <!-- Collapsible Drawer -->
+            <div class="service-details-drawer">
+              <div class="drawer-content">
+                <p class="drawer-desc">Transform the shape, color, alignment, and spacing of your teeth. Utilizing digital mapping, we design thin ceramic veneers or shape advanced composite bonding materials. We curate every tooth's proportions, ensuring it looks natural under various lighting conditions.</p>
+                <div class="drawer-spec-grid">
+                  <div><strong>Ideal For:</strong> Chipped, crooked, or permanently stained teeth, diastemas (gaps), worn edges.</div>
+                  <div><strong>Recovery:</strong> Zero downtime. Complete treatment in 1 to 2 sessions.</div>
+                </div>
+                <ul class="drawer-bullets">
+                  <li>Digital smile visualization before preparation</li>
+                  <li>Minimal-prep, durable porcelain veneers</li>
+                  <li>Hand-crafted tooth-colored composite bonding</li>
+                </ul>
+              </div>
+            </div>
+            <button class="btn-drawer-toggle">Learn More <span>▼</span></button>
+          </div>
+
+          <!-- Teeth Whitening -->
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L14.85 7.8L21.25 8.7L16.6 13.25L17.7 19.6L12 16.6L6.3 19.6L7.4 13.25L2.75 8.7L9.15 7.8L12 2Z" fill="#82E600" fill-opacity="0.2" stroke="#82E600" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Laser Teeth Whitening</h3>
+            <p class="service-text">Safe, high-efficiency, medical-grade whitening treatments that reverse yellowing and deep-set stains, brightening teeth by several shades in one session.</p>
+            
+            <!-- Collapsible Drawer -->
+            <div class="service-details-drawer">
+              <div class="drawer-content">
+                <p class="drawer-desc">Experience swift and safe shade improvement. We apply a protective blockout gel to insulate your gums, then paint a hydrogen peroxide whitening formula on the enamel. This is activated using a modern blue laser to quickly dissolve dark food and age stains without causing hot/cold sensitivity.</p>
+                <div class="drawer-spec-grid">
+                  <div><strong>Ideal For:</strong> Yellowing enamel, coffee/tea/tobacco stains, age-related discoloration.</div>
+                  <div><strong>Recovery:</strong> Instant results. Avoid staining foods (red wine, curry) for 48 hours.</div>
+                </div>
+                <ul class="drawer-bullets">
+                  <li>Achieve up to 8 shades lighter in 45 minutes</li>
+                  <li>Enamel-safe light wavelengths (zero structure damage)</li>
+                  <li>Desensitizing post-treatment sealers included</li>
+                </ul>
+              </div>
+            </div>
+            <button class="btn-drawer-toggle">Learn More <span>▼</span></button>
+          </div>
+
+          <!-- Laser Dentistry -->
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 12H19M19 12L15 8M19 12L15 16" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="5" cy="12" r="2" fill="#82E600"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Laser Soft-Tissue Therapy</h3>
+            <p class="service-text">Minimized bleeding, fast healing, and comfortable tissue contouring. Modern laser technology allows stitches-free operations for gums and cheeks.</p>
+            
+            <!-- Collapsible Drawer -->
+            <div class="service-details-drawer">
+              <div class="drawer-content">
+                <p class="drawer-desc">Dental lasers replace scalpels for gum treatments. The laser sterilizes the treatment site and seal-cauterizes blood vessels simultaneously, resulting in virtually no swelling, bleeding, or postoperative pain. Highly accurate contouring creates a clean, symmetrical gumline.</p>
+                <div class="drawer-spec-grid">
+                  <div><strong>Ideal For:</strong> Gummy smiles, gingival swelling, canker sore pain relief, tight tongue ties.</div>
+                  <div><strong>Recovery:</strong> Quick tissue healing within 24 to 48 hours. No stitches required.</div>
+                </div>
+                <ul class="drawer-bullets">
+                  <li>Suture-free, comfortable recovery</li>
+                  <li>Dramatically reduced infection risk during healing</li>
+                  <li>Precise micro-shaping of gum arches</li>
+                </ul>
+              </div>
+            </div>
+            <button class="btn-drawer-toggle">Learn More <span>▼</span></button>
+          </div>
+
+          <!-- Orthodontics & Check-ups -->
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="#FFFFFF" stroke-width="2"/>
+                <path d="M8 12H16M12 8V16" stroke="#82E600" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Preventative Check-ups</h3>
+            <p class="service-text">Detailed diagnostics utilizing high-resolution X-rays and deep cleanings. Early detection of cavities, plaque build-ups, and structural concerns.</p>
+            
+            <!-- Collapsible Drawer -->
+            <div class="service-details-drawer">
+              <div class="drawer-content">
+                <p class="drawer-desc">Protect your smile with proactive diagnostics. Our comprehensive check-up incorporates low-dose digital radiographs and oral cancer screenings. This is paired with ultrasonic scaling to remove hardened calculus (tartar) and active polishing to sweep away surface stains.</p>
+                <div class="drawer-spec-grid">
+                  <div><strong>Ideal For:</strong> Tartar buildup, early-stage cavity warnings, routine mouth cleaning (every 6 months).</div>
+                  <div><strong>Recovery:</strong> Immediate return to normal eating and activities.</div>
+                </div>
+                <ul class="drawer-bullets">
+                  <li>Low-dose radiation digital X-ray diagnostics</li>
+                  <li>Ultrasonic plaque scaling (more comfortable than manual tools)</li>
+                  <li>Periodontal pocket screening to check gum vitality</li>
+                </ul>
+              </div>
+            </div>
+            <button class="btn-drawer-toggle">Learn More <span>▼</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Reviews Section -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header align-center">
+          <span class="sub-heading reveal-item">Testimonials</span>
+          <h2 class="section-title reveal-text">338+ Reviews. 4.9 Stars on Google.</h2>
+          <p class="section-desc reveal-item">Read what our patients say about their clinical experiences at Dr. Sachin's specialty center.</p>
+        </div>
+
+        <!-- Custom Slider / Carousel -->
+        <div class="reviews-carousel-wrapper reveal-item">
+          <div class="reviews-carousel">
+            <!-- Review 1 -->
+            <div class="review-slide active">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">"Dr Sachin gave the best treatment, and is quite skilled at his work."</p>
+              <div class="reviewer-meta">
+                <div class="reviewer-avatar">R</div>
+                <div class="reviewer-info">
+                  <h4 class="reviewer-name">Rajesh Kumar</h4>
+                  <p class="reviewer-status">Verified Google Reviewer</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-slide">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">"I highly recommend this clinic to anyone looking for quality dental care."</p>
+              <div class="reviewer-meta">
+                <div class="reviewer-avatar">A</div>
+                <div class="reviewer-info">
+                  <h4 class="reviewer-name">Ananya Sharma</h4>
+                  <p class="reviewer-status">Verified Google Reviewer</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-slide">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">"Brilliant skills and experience in his profession and patient focused."</p>
+              <div class="reviewer-meta">
+                <div class="reviewer-avatar">V</div>
+                <div class="reviewer-info">
+                  <h4 class="reviewer-name">Vikram Rao</h4>
+                  <p class="reviewer-status">Verified Google Reviewer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation Dots -->
+          <div class="carousel-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+          </div>
+
+          <!-- Prev/Next Buttons -->
+          <button class="carousel-arrow prev" aria-label="Previous Review">‹</button>
+          <button class="carousel-arrow next" aria-label="Next Review">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Booking Form Section -->
+    <section class="booking-section" id="booking">
+      <div class="glow-orb orb-5"></div>
+      <div class="container small-container">
+        <div class="section-header align-center">
+          <span class="sub-heading reveal-item">Online Booking</span>
+          <h2 class="section-title reveal-text">Request An Appointment</h2>
+          <p class="section-desc reveal-item">Fill out the secure form below to request a preferred date and time. Our coordinator will contact you within 1 hour to finalize.</p>
+        </div>
+
+        <div class="booking-card reveal-item">
+          <form id="booking-form" class="booking-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="patient-name" class="form-label">Full Name</label>
+                <input type="text" id="patient-name" name="name" class="form-input" placeholder="e.g., John Doe" required>
+                <span class="form-error">Please enter your name</span>
+              </div>
+
+              <div class="form-group">
+                <label for="patient-phone" class="form-label">Phone Number</label>
+                <input type="tel" id="patient-phone" name="phone" class="form-input" placeholder="e.g., +91 98765 43210" required>
+                <span class="form-error">Please enter a valid phone number</span>
+              </div>
+
+              <div class="form-group">
+                <label for="patient-email" class="form-label">Email Address</label>
+                <input type="email" id="patient-email" name="email" class="form-input" placeholder="e.g., john@example.com" required>
+                <span class="form-error">Please enter a valid email</span>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-service" class="form-label">Dental Service Needed</label>
+                <select id="booking-service" name="service" class="form-select" required>
+                  <option value="" disabled selected>Select a Service</option>
+                  <option value="Root Canal Therapy">Microscopic Root Canal (Clinic Specialty)</option>
+                  <option value="Dental Implants">Dental Implants</option>
+                  <option value="Cosmetic Bonding / Veneers">Cosmetic Smiles & Veneers</option>
+                  <option value="Teeth Whitening">Laser Teeth Whitening</option>
+                  <option value="Check-ups & Cleaning">Preventative Check-up & Clean</option>
+                  <option value="Laser Soft Tissue">Laser Dentistry</option>
+                  <option value="Oral Surgery / Extractions">Extractions & Oral Surgery</option>
+                  <option value="Emergency Care">Emergency Care / Pain Relief</option>
+                </select>
+                <span class="form-error">Please select a service</span>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-date" class="form-label">Preferred Date</label>
+                <input type="date" id="booking-date" name="date" class="form-input" required>
+                <span class="form-error">Please select a date</span>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-time" class="form-label">Preferred Time Slot</label>
+                <select id="booking-time" name="time" class="form-select" required>
+                  <option value="" disabled selected>Select Time Slot</option>
+                  <option value="Morning (9:30 AM - 12:30 PM)">Morning (9:30 AM - 12:30 PM)</option>
+                  <option value="Afternoon (12:30 PM - 4:00 PM)">Afternoon (12:30 PM - 4:00 PM)</option>
+                  <option value="Evening (4:00 PM - 8:00 PM)">Evening (4:00 PM - 8:00 PM)</option>
+                </select>
+                <span class="form-error">Please select a time slot</span>
+              </div>
+            </div>
+
+            <div class="form-group full-width margin-top">
+              <label for="booking-notes" class="form-label">Additional Symptoms / Details (Optional)</label>
+              <textarea id="booking-notes" name="notes" class="form-textarea" placeholder="Describe any pain, dental history, or specific requests..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-submit full-width">
+              <span class="btn-text">Submit Appointment Request</span>
+              <span class="btn-spinner"></span>
+            </button>
+          </form>
+
+          <!-- Success State Display -->
+          <div class="booking-success" id="booking-success-message">
+            <div class="success-icon-box">
+              <svg class="success-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="#82E600" stroke-width="2" stroke-linecap="round"/>
+                <path d="M22 4L12 14.01l-3-3" stroke="#82E600" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="success-title">Request Submitted Successfully!</h3>
+            <p class="success-desc">Thank you, <span id="summary-name">Patient</span>. Your request for a <strong id="summary-service">Root Canal</strong> on <strong id="summary-date">Date</strong> during the <strong id="summary-time">Time Slot</strong> has been logged.</p>
+            <p class="success-followup">Our clinical assistant will contact you at <strong id="summary-phone">Phone</strong> shortly to finalize your visit scheduling. Keep a check on your phone!</p>
+            <button class="btn btn-secondary margin-top-sm" id="btn-reset-form">Request Another Appointment</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact Info -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Text Info -->
+          <div class="contact-info">
+            <span class="sub-heading reveal-item">Contact Details</span>
+            <h2 class="section-title reveal-text">We are ready to restore your smile.</h2>
+            <p class="contact-lead reveal-item">Dr. Sachin's Dental Clinic is located in the heart of AECS Layout, Marathahalli. Stop by or call us directly.</p>
+            
+            <div class="contact-details-list reveal-item">
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="detail-text">
+                  <h4>Clinic Address</h4>
+                  <p>1354, 60 Feet Rd, AECS Layout - D Block, AECS Layout, Marathahalli, Bengaluru, Karnataka 560037</p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="detail-text">
+                  <h4>Call Clinic Office</h4>
+                  <p><a href="tel:08861446589" class="phone-link">088614 46589</a></p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div class="detail-text">
+                  <h4>Working Hours</h4>
+                  <p>Daily: 9:30 AM – 8:00 PM <span class="hours-badge">Closes at 8 PM</span></p>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </div>
+                <div class="detail-text">
+                  <h4>Instagram Profile</h4>
+                  <p><a href="https://www.instagram.com/drsachins_dentalclinic/" target="_blank" class="instagram-link">@drsachins_dentalclinic</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Styled Map Iframe / Visual Mock -->
+          <div class="contact-map-wrapper reveal-item">
+            <div class="map-container">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.1189914757303!2d77.70514937576594!3d12.964230815049581!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae13970b55b2eb%3A0xe54ba85c3f3faee3!2sDr.Sachin&#39;s%20dental%20clinic%20%26%20%22Root%20Canal%22%20Specialty%20Centre!5e0!3m2!1sen!2sin!4v1719999999999!5m2!1sen!2sin" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                class="google-map-iframe">
+              </iframe>
+              <div class="map-overlay">
+                <a href="https://maps.app.goo.gl/hG5cKk35171f11" target="_blank" class="btn btn-map-nav">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="map-nav-icon"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                  Get Directions on Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-link">
+            <div class="logo-wrapper">
+              <img src="images/logo.png" alt="Dr. Sachin's Dental Clinic Logo" class="logo-img">
+            </div>
+            <div class="logo-text">
+              <span class="logo-title">DR. SACHIN'S</span>
+              <span class="logo-subtitle">Dental clinic & "Root Canal" Specialty Centre</span>
+            </div>
+          </div>
+          <p class="footer-desc">Providing high-precision, painless, state-of-the-art dental care. Microscopic endodontics, cosmetic restorations, and dental implants.</p>
+          <div class="footer-social-links">
+            <a href="https://www.instagram.com/drsachins_dentalclinic/" target="_blank" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h4 class="footer-col-title">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">Dr. Sachin BDS, MDS</a></li>
+              <li><a href="#services">Clinical Services</a></li>
+              <li><a href="#reviews">Patient Reviews</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Specialty Info</h4>
+            <ul class="footer-links">
+              <li><a href="#services">Painless Root Canals</a></li>
+              <li><a href="#services">Digital Dental X-Rays</a></li>
+              <li><a href="#services">Single-Visit Therapy</a></li>
+              <li><a href="#services">Aesthetic Implants</a></li>
+              <li><a href="#services">Gum Contouring</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Clinic Support</h4>
+            <ul class="footer-links">
+              <li><a href="tel:08861446589">Call: 088614 46589</a></li>
+              <li><a href="#booking">Book Appointment Online</a></li>
+              <li><a href="#contact">Emergency Contacts</a></li>
+              <li><a href="#contact">How to Reach Us</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Dr. Sachin's Dental Clinic & "Root Canal" Specialty Centre. All rights reserved.</p>
+        <p class="developer">Design by Antigravity AI | Premium Web Experience</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Animation & UI Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <!-- Main Application Script -->
+  <script src="app.js"></script>
+</body>
+</html>
